@@ -1,0 +1,16 @@
+.bold{
+    font-weight: 900;
+}
+.cur{
+    font-style: italic;
+}
+.font{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.color{
+    color:rgb(230, 67, 67)
+}
+.bg{
+    background: rgb(42, 250, 87) url("../img/i.webp") repeat-y 100% fixed; 
+    background-size: 100px auto;
+}
